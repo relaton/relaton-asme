@@ -21,6 +21,6 @@ Gem::Specification.new do |spec|
   spec.files = Dir.glob(%w[lib/**/* README.adoc CHANGELOG.md LICENSE])
   spec.require_paths = ["lib"]
 
-  spec.add_dependency "lutaml-model", "~> 0.7"
+  spec.add_dependency "lutaml", "~> 0.12.0"
   spec.add_dependency "mechanize"
 end
